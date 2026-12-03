@@ -13,7 +13,7 @@ import { useCallback, useState } from "react";
 
 const images = require.context('../../public/images', true);
 
-const ABOUT_TEXT = "We've already hit your windshield, now we're hitting your speakers! Out of the depths of the Sunnyvale Projects, Bird Strike is here to distribute rock and roll to the masses. Our sound is made of a unique and ecclectic mix of hard rock, punk, blues, and prog. Come see us live in the Bay Area!";
+const ABOUT_TEXT = "We've already hit your windshield, now we're hitting your speakers! Bird Strike is a rock band from Sunnyvale that mixes a hard-hitting punk riffs with serious hard rock shredding. Hear strange lyrics and sick riffs when you see us live in the Bay Area!\n\nWe're also working on an EP which should hopefully come out early 2027.";
 
 function AboutPage() {
     const theme = useTheme();
